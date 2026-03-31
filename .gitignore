@@ -1,0 +1,14 @@
+# Environments
+venv/
+env/
+
+# Database
+*.db
+stockpulse.db
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# OS generated files
+.DS_Store
